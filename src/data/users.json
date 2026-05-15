@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1778857551186",
+    "name": "ruhi",
+    "email": "ruhi@gmail.com",
+    "role": "viewer",
+    "status": "active",
+    "createdAt": "2026-05-15T15:05:51.186Z",
+    "updatedAt": "2026-05-15T15:05:51.186Z"
+  },
+  {
+    "id": "1778857570151",
+    "name": "rishi",
+    "email": "rishi@gmail.com",
+    "role": "editor",
+    "status": "inactive",
+    "createdAt": "2026-05-15T15:06:10.151Z",
+    "updatedAt": "2026-05-15T15:06:10.151Z"
+  }
+]
