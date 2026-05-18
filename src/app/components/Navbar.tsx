@@ -15,16 +15,13 @@ export default function Navbar() {
               </div>
               <div className="ml-3">
                 <h1 className="text-xl font-bold text-gray-900">User Management</h1>
-                <p className="text-xs text-gray-500">Admin Dashboard</p>
+                <p className="text-xs text-gray-500">manage users easily</p>
               </div>
             </div>
           </div>
           
           <div className="flex items-center gap-4">
             <div className="hidden sm:flex items-center gap-2 text-sm">
-              <span className="px-3 py-1 bg-green-100 text-green-700 rounded-full font-medium">
-                Live
-              </span>
             </div>
             
             <div className="flex items-center gap-2">
@@ -34,9 +31,6 @@ export default function Navbar() {
                 </svg>
               </button>
               
-              <div className="w-8 h-8 bg-gradient-to-br from-indigo-500 to-purple-500 rounded-full flex items-center justify-center">
-                <span className="text-white text-sm font-semibold">A</span>
-              </div>
             </div>
           </div>
         </div>
