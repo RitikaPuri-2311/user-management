@@ -1,8 +1,8 @@
 // src/__tests__/UserCard.test.tsx
 import { render, screen, RenderResult } from '@testing-library/react';
 import userEvent, { UserEvent } from '@testing-library/user-event';
-import UserCard from '../components/UserCard';
-import type { User, UserCardProps } from '@/types/user';
+import UserCard from "../app/components/UserCard";
+import type { User, UserCardProps } from "../app/types/user";
 
 // ✅ Typed mock data
 const mockUser: User = {

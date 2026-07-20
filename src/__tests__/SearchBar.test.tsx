@@ -1,7 +1,7 @@
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import SearchBar from "../components/SearchBar.tsx";
-import type { UserFilters } from "../types/user";
+import SearchBar from "../app/components/SearchBar";
+import type { UserFilters } from "../app/types/user";
 
 // ─── Helper: default empty filters ───────────────────
 const defaultFilters: UserFilters = { query: "" };

@@ -1,36 +1,84 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# User Management Dashboard
 
-## Getting Started
+A modern Next.js user management app for creating, viewing, editing, deleting, and searching users. The project uses a local JSON-backed API to simulate persistence and includes form validation, toast notifications, and a responsive dashboard layout.
 
-First, run the development server:
+## Features
+
+- Create new users
+- Edit existing user details
+- Delete users with confirmation
+- Search and filter users by name, email, role, and status
+- View summary cards for active, inactive, pending, and total users
+- Local persistence using a JSON file
+- Unit and component tests with Jest and Testing Library
+
+## Tech Stack
+
+- Next.js 16
+- React 19
+- TypeScript
+- Tailwind CSS
+- Jest + Testing Library
+
+## Prerequisites
+
+Make sure you have the following installed:
+
+- Node.js 18 or newer
+- npm
+
+## Installation
+
+1. Clone the repository
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+## Running the App
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open http://localhost:3000 in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Testing
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Run the test suite:
 
-## Learn More
+```bash
+npm test
+```
 
-To learn more about Next.js, take a look at the following resources:
+Generate coverage:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm run test:coverage
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Project Structure
 
-## Deploy on Vercel
+```text
+src/
+  app/
+    api/           # API routes for user CRUD operations
+    components/    # UI components such as forms, cards, search, and modals
+    lib/           # File-based database helper
+    types/         # TypeScript interfaces and types
+  data/            # JSON storage for users
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## API Endpoints
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- GET /api/users - Fetch all users
+- POST /api/users - Create a user
+- PUT /api/users/[id] - Update a user
+- DELETE /api/users/[id] - Delete a user
+
+## Notes
+
+User data is stored in [src/data/users.json](src/data/users.json), so changes made through the app will persist locally during development.
